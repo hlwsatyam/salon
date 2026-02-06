@@ -232,7 +232,7 @@ export async function generateMetadata(): Promise<Metadata> {
           url: `${baseUrl}/og-image-salon.jpg`,
           width: 1200,
           height: 630,
-          alt: 'Best Salon in Karnal - Hair & Beauty Services',
+         
         },
       ],
       videos: [
@@ -240,7 +240,7 @@ export async function generateMetadata(): Promise<Metadata> {
           url: `${baseUrl}/videos/makeup-demo.mp4`,
           width: 1280,
           height: 720,
-          alt: 'Makeup Artist Demo Video - Beauty Karnal',
+         
         },
       ],
     },
@@ -261,8 +261,8 @@ export async function generateMetadata(): Promise<Metadata> {
       google: 'google-site-verification-code-here',
       yandex: 'yandex-verification-code',
       yahoo: 'yahoo-verification',
-      bing: 'bing-verification',
-      pinterest: 'pinterest-verification',
+     
+     
     },
     
     // Apple specific
@@ -303,8 +303,8 @@ export async function generateMetadata(): Promise<Metadata> {
     // Other metadata
     classification: 'Beauty Salon, Makeup Artist, Hair Stylist',
     abstract: 'Professional makeup artists and beauty salon services in Karnal, Haryana',
-    topic: 'Beauty & Makeup Services',
-    subject: 'Makeup Artist Salon Beauty Services',
+ 
+   
     
     // Additional SEO fields
     referrer: 'origin-when-cross-origin',

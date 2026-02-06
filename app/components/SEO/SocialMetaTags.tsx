@@ -49,7 +49,6 @@ export default function SocialMetaTags() {
       <meta property="linkedin:published_time" content={new Date().toISOString()} />
       
       {/* Pinterest Meta Tags */}
-      <meta name="pinterest" content="nopin" description="Best Makeup Artist in Karnal" />
       <meta property="pinterest:media" content={`${siteUrl}/pinterest-image.jpg`} />
       <meta property="pinterest:source" content={siteUrl} />
       
